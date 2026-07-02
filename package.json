@@ -1,0 +1,17 @@
+{
+  "name": "agepl-gmail-backend",
+  "version": "1.0.0",
+  "description": "Local backend that sends Contact, Career, and Feedback form emails via Gmail API",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "dev": "node server.js",
+    "get-refresh-token": "node get-refresh-token.js"
+  },
+  "dependencies": {
+    "googleapis": "^140.0.0",
+    "express": "^4.19.2",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5"
+  }
+}
